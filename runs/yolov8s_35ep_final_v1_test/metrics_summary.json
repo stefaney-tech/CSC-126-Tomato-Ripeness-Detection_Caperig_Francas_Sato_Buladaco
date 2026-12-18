@@ -1,0 +1,9 @@
+{
+  "test_images": 106,
+  "gpu": "Tesla T4",
+  "image_size": 640,
+  "precision": 0.7228528769633152,
+  "recall": 0.6343478096856692,
+  "mAP50": 0.6995063349457405,
+  "inference_ms_per_image": 10.623280584895237
+}

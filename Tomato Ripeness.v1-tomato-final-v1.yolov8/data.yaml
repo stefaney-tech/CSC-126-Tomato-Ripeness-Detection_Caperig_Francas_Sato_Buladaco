@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['half-ripe', 'not_ripe', 'ripe']
+
+roboflow:
+  workspace: stefs-workspace-ktgse
+  project: tomato-ripeness-jionb-zoiru
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/stefs-workspace-ktgse/tomato-ripeness-jionb-zoiru/1
